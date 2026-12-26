@@ -23,4 +23,4 @@ include $(DEVICE_PATH)/BoardConfigCommon.mk
 
 include $(VENDOR_PATH)/BoardConfigVendor.mk
 
-TARGET_SYSTEM_PROP :=  device/google/raviole/system.prop
+TARGET_SYSTEM_PROP :=  device/google/raviole/raven/system.prop

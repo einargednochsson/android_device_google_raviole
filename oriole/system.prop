@@ -1,0 +1,6 @@
+# Configuration for Pixel 6
+ro.infinity.soc=Google Tensor G1
+ro.infinity.battery=4614 mAh  30W | 21W | 7.5W
+ro.infinity.display=6.4" AMOLED 1080x2400, 90Hz
+ro.infinity.camera=50MPMain+12MPUltraWide+8MPFront
+ro.product.marketname=Pixel 6

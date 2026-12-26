@@ -88,3 +88,9 @@ DEVICE_MANIFEST_FILE += \
     $(DEVICE_PATH)/vintf/manifest.xml
 DEVICE_PRODUCT_COMPATIBILITY_MATRIX_FILE += \
     $(DEVICE_PATH)/vintf/device_framework_matrix_product.xml
+    
+# BCR
+$(call inherit-product, vendor/bcr/bcr.mk)
+
+# Google Camera
+$(call inherit-product-if-exists, vendor/google/camera/config.mk)  

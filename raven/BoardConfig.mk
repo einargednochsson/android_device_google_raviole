@@ -22,3 +22,5 @@ SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += \
 include $(DEVICE_PATH)/BoardConfigCommon.mk
 
 include $(VENDOR_PATH)/BoardConfigVendor.mk
+
+TARGET_SYSTEM_PROP :=  device/google/raviole/system.prop
